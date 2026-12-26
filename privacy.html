@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Matter · Privacy · 隐私政策</title>
+<style>
+:root{color-scheme:light dark;--fg:#172238;--bg:#fbfcff;--link:#1353bc;--rule:#d4dfec}
+@media(prefers-color-scheme:dark){:root{--fg:#f0f4fb;--bg:#101622;--link:#8bc4ff;--rule:#324359}}
+body{margin:auto;max-width:40rem;padding:1.6rem clamp(1.2rem,5vw,3rem) 4rem;color:var(--fg);background:var(--bg);font:1.05rem/1.62 system-ui,sans-serif;overflow-wrap:anywhere}
+#zh,#zh:target~#en{display:none}#zh:target{display:block}
+nav{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:.9rem}
+strong,h1,h2{font-weight:650}h1{font-size:2rem;margin:1.6rem 0 .65rem}h2{font-size:1.2rem;margin:1.65rem 0 .35rem}
+p,ol{margin:.4rem 0 .8rem}ol{padding-left:1.45rem}li+li{margin-top:.45rem}
+a{color:var(--link);text-underline-offset:.18em}footer{border-top:1px solid var(--rule);margin-top:2rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<article id="zh" lang="zh-Hans">
+<nav><strong>Matter</strong><a href="#en" lang="en">English</a></nav>
+<h1>隐私政策</h1>
+<p>在 Matter 中，你可以在 iPhone 上查看自己网关收到的短信和线路状态。离线示例仅使用虚构数据。</p>
+<h2>配对和刷新</h2>
+<p>扫码时，系统在本机识别二维码。Matter 不保存或上传相机画面。你也可以粘贴配对码。确认地址后，App 通过 HTTPS 把一次性配对码交给指定网关，换取只读凭据。连接附近的网关时，系统可能请求本地网络权限。</p>
+<p>刷新时，App 凭此凭据向网关请求线路标识、名称、在线和 SIM 卡状态，以及最近收到的短信、发件人、时间和消息标识。网关会看到连接的 IP 地址，适配器会保存授权摘要，用于验证访问，直至撤销授权或由新手机替换。Matter 不读取 iPhone 系统短信或通讯录。</p>
+<h2>保存和清除</h2>
+<p>App 把网关地址和凭据保存在仅本机解锁后可用的钥匙串中。短信在内存中显示，搜索在本机完成。你主动复制的文字会进入本机剪贴板，两分钟后过期。粘贴到其他 App 的副本由相应 App 管理。</p>
+<p>解除配对会清除本机凭据和会话数据，并尝试在网关撤销授权。若撤销失败，请在网关上手动撤销。要删除网关中的短信或查看记录留存规则，请在网关端操作。你可以随时在 iPhone 设置里撤回相机和本地网络权限。</p>
+<h2>共享和联系</h2>
+<p>App 不向开发者传送收件箱内容，也不集成广告、分析或跨应用追踪服务。如你主动联系我们，我们仅用所提供的联系方式和问题描述处理请求，如需删除可联系我们。请勿发送短信内容、配对码或密钥。</p>
+<p>隐私咨询或删除支持记录，请联系 Matter 支持 <a href="mailto:think_company@163.com">think_company@163.com</a>。</p>
+<footer><a href="support.html#zh">使用帮助</a></footer>
+</article>
+<article id="en" lang="en">
+<nav><strong>Matter</strong><a href="#zh" lang="zh-Hans">简体中文</a></nav>
+<h1>Privacy policy</h1>
+<p>Matter lets you view messages and line status from your own gateway on your iPhone. The offline sample uses fictional data.</p>
+<h2>Pairing and refreshing</h2>
+<p>iOS scans the QR code on your phone. Matter does not save or upload camera images. You can also paste a pairing code. After you confirm the address, Matter sends the one-time code to that gateway over HTTPS in exchange for a read-only credential. iOS may ask for local network access if the gateway is nearby.</p>
+<p>When you refresh, Matter uses this credential to request line IDs, labels, connection and SIM status, and recent incoming texts with sender, time and message ID. Your gateway sees the IP address of the connection. The adapter keeps a digest of the credential to verify access until revoked or replaced. Matter does not read your iPhone’s Messages or Contacts.</p>
+<h2>Storage and removal</h2>
+<p>The gateway address and credential stay in this iPhone’s Keychain and are accessible while it is unlocked. Messages stay in memory and search runs on the phone. Text you copy goes to the local clipboard and expires after two minutes. Other apps manage any copies you paste into them.</p>
+<p>Unpairing clears the local credential and session and attempts to revoke access on the gateway. If that fails, revoke access on the gateway itself. Manage stored messages and retention there. You can withdraw camera and local network permissions in iPhone Settings.</p>
+<h2>Sharing and contact</h2>
+<p>The app does not send inbox contents to the developer. It uses no ads, analytics or cross-app tracking. If you contact us, we use the details you send to respond. You can request deletion by email. Please leave out message contents, pairing codes and keys.</p>
+<p>For privacy questions or to request deletion of support records, email Matter Support at <a href="mailto:think_company@163.com">think_company@163.com</a>.</p>
+<footer><a href="support.html">Get support</a></footer>
+</article>
+</main>
+</body>
+</html>
